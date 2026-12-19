@@ -1,0 +1,19 @@
+=== PROMPT PARA COLAR NO CODEX (PRIMEIRA MENSAGEM) ===
+
+Antes de fazer qualquer alteração, leia obrigatoriamente nesta ordem:
+1. AGENTS.md (regras invioláveis do projeto)
+2. docs/STATUS.md (onde paramos e o que já está pronto)
+3. docs/DESIGN_SYSTEM.md, docs/DATA_MODEL.md e docs/USER_JOURNEY.md
+
+Resumo importante:
+- Sou iniciante em programação, então explique passos manuais de forma simples e sem jargões.
+- O projeto "Birl" é um PWA (SEM APK) em React + Vite + TypeScript + Tailwind v4 para os treinos dos meus pais (/pai em True Cobalt #19297C, /mae em Sweet Salmon #FE938C com texto #3D0D0B / #B53830, fundo Alice Blue #DDF0FF, positivo Hunter Green #2C633F, negativo Dark Amaranth #9C0D38).
+- Regra crítica: 100% GRATUITO no Firebase Spark, SEM cartão de crédito (NUNCA sugerir ou ativar Firebase Cloud Storage ou Cloud Functions; GIFs via URL ou pasta public/exercises/ e recados de áudio curtos de até 45s salvos em sessionAudios no Firestore).
+- A Fase 2 (MVP interativo local com dados demo) já está pronta e validada com `npm run typecheck` e `npm run build`.
+
+Como rodar localmente neste outro computador:
+1. Instalar Node.js LTS (https://nodejs.org/)
+2. Rodar `npm install`
+3. Rodar `npm run dev` e abrir http://localhost:5173/ (ou /admin, /pai, /mae)
+
+Confirme em poucas linhas o que você entendeu do estado atual e aguarde meu próximo pedido (vou passar ajustes/exercícios reais ou pedir para conectar o Firebase Spark da Fase 3). Sempre atualize `docs/STATUS.md` ao concluir cada entrega.

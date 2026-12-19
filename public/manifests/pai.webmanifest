@@ -1,0 +1,32 @@
+{
+  "name": "Treino do Pai",
+  "short_name": "Treino Pai",
+  "description": "Aplicativo de treinos personalizado do Pai",
+  "start_url": "/pai",
+  "scope": "/pai",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#DDF0FF",
+  "theme_color": "#19297C",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/icons/cane-pai-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/cane-pai-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/cane-pai.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

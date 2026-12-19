@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Roboto", system-ui, -apple-system, sans-serif;
+
+  /* Base neutra */
+  --color-alice: #DDF0FF;
+  --color-alice-border: #B6D4EE;
+  --color-ink: #0F172A;
+  --color-ink-muted: #334155;
+
+  /* Tema do Pai — True Cobalt */
+  --color-cobalt: #19297C;
+  --color-cobalt-hover: #111D5C;
+  --color-cobalt-soft: #E8EEFC;
+
+  /* Tema da Mãe — Sweet Salmon + pares acessíveis */
+  --color-salmon: #FE938C;
+  --color-salmon-hover: #F57C74;
+  --color-salmon-ink: #3D0D0B;
+  --color-salmon-deep: #B53830;
+  --color-salmon-soft: #FFF1F0;
+
+  /* Semânticas */
+  --color-hunter: #2C633F;
+  --color-hunter-hover: #214D30;
+  --color-hunter-soft: #E6F4EA;
+
+  --color-amaranth: #9C0D38;
+  --color-amaranth-hover: #7D0A2C;
+  --color-amaranth-soft: #FCE7EE;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-alice);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    &:focus-visible {
+      outline: 3px solid var(--color-cobalt);
+      outline-offset: 2px;
+    }
+  }
+}
+
+/* A brief press state remains visible on touch screens without relying on hover. */
+.active-workout-screen :is(button:not(:disabled), a[href]) {
+  transition: opacity 140ms ease-out, scale 140ms ease-out,
+    background-color 140ms ease-out, border-color 140ms ease-out;
+}
+
+.active-workout-screen :is(button:not(:disabled), a[href]):active {
+  opacity: 0.78;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .active-workout-screen :is(button:not(:disabled), a[href]):active {
+    scale: 0.97;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .active-workout-screen :is(button:not(:disabled), a[href]) {
+    transition: none;
+  }
+}
+
+/* Native <dialog> modal scroll containment (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  max-width: min(94vw, 520px);
+  width: 100%;
+  overflow: visible;
+}
+
+dialog::backdrop {
+  background-color: rgb(15 23 42 / 0.65);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}

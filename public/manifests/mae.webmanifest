@@ -1,0 +1,32 @@
+{
+  "name": "Treino da Mãe",
+  "short_name": "Treino Mãe",
+  "description": "Aplicativo de treinos personalizado da Mãe",
+  "start_url": "/mae",
+  "scope": "/mae",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#DDF0FF",
+  "theme_color": "#FE938C",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/icons/cane-mae-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/cane-mae-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/cane-mae.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
