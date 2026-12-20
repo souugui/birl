@@ -181,7 +181,7 @@
 ### Página de teste no GitHub Pages — 2026-12-20 ✅
 - [x] A página em `souugui.github.io/birl/` ficava vazia porque o GitHub Pages servia o código-fonte, enquanto o app precisa dos arquivos compilados pelo Vite.
 - [x] O build agora usa `/birl/` no Pages, o React Router respeita esse caminho, os ícones e manifests usam endereços relativos e um fallback recupera rotas internas como Pai, Mãe e Admin.
-- [x] Adicionado fluxo do GitHub Actions para verificar TypeScript, gerar `dist` e publicar o PWA ao atualizar `main`. Em **Settings → Pages**, a origem deve ser **GitHub Actions**. Os dados ainda ficam separados por navegador até a conexão com o Firebase Spark.
+- [x] Adicionado fluxo do GitHub Actions para verificar TypeScript, gerar `dist` e publicar o PWA ao atualizar `main`. O site foi publicado e validado em `https://souugui.github.io/birl/`: HTML, JavaScript, CSS e os dois manifests PWA respondem corretamente. Os dados ainda ficam separados por navegador até a conexão com o Firebase Spark.
 
 ---
 
