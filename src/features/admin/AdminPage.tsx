@@ -63,7 +63,7 @@ export function AdminPage() {
               Restaurar teste
             </button>
             <a
-              href="/pai"
+              href={`${import.meta.env.BASE_URL}pai`}
               target="_blank"
               rel="noreferrer"
               className="inline-flex min-h-[42px] items-center gap-1.5 rounded-xl border border-[#D7E3EC] bg-white px-3.5 text-sm font-medium text-[#19297C] transition-colors hover:bg-[#E8EEFC]"
@@ -72,7 +72,7 @@ export function AdminPage() {
               <ExternalLink className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
-              href="/mae"
+              href={`${import.meta.env.BASE_URL}mae`}
               target="_blank"
               rel="noreferrer"
               className="inline-flex min-h-[42px] items-center gap-1.5 rounded-xl border border-[#D7E3EC] bg-white px-3.5 text-sm font-medium text-[#B53830] transition-colors hover:bg-[#FFF1F0]"

@@ -23,13 +23,14 @@ function RouteTitleUpdater() {
     const touchIcon = document.querySelector<HTMLLinkElement>(
       'link[rel="apple-touch-icon"]',
     );
+    const assetBase = import.meta.env.BASE_URL;
     if (favicon) {
-      favicon.href = isMotherApp ? '/icons/cane-mae.svg' : '/icons/cane-pai.svg';
+      favicon.href = `${assetBase}icons/cane-${isMotherApp ? 'mae' : 'pai'}.svg`;
     }
     if (touchIcon) {
       touchIcon.href = isMotherApp
-        ? '/icons/cane-mae-192.png'
-        : '/icons/cane-pai-192.png';
+        ? `${assetBase}icons/cane-mae-192.png`
+        : `${assetBase}icons/cane-pai-192.png`;
     }
 
     if (pathname.startsWith('/pai')) {
@@ -49,7 +50,7 @@ function RouteTitleUpdater() {
 export function App() {
   return (
     <BirlStoreProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <RouteTitleUpdater />
         <Routes>
           <Route path="/" element={<PreviewHubPage />} />

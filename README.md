@@ -22,6 +22,12 @@ Sistema simples, limpo e **100% gratuito** para montar treinos pela internet e e
 | [`docs/DESIGN_SYSTEM.md`](docs/DESIGN_SYSTEM.md) | Guia visual (letras grandes, contraste alto, layout limpo) |
 | [`docs/adr/`](docs/adr/) | Por que escolhemos PWA, Firebase Spark e estratégia de GIFs |
 
+## Versão de teste no GitHub Pages
+
+O site de teste fica em <https://souugui.github.io/birl/>. Para ativar a publicação automática, no repositório abra **Settings → Pages** e escolha **GitHub Actions** em **Build and deployment**. Depois disso, cada envio à branch `main` gera e publica o site.
+
+Esta versão ainda usa dados guardados no navegador de cada aparelho; as mudanças do painel não são compartilhadas entre celulares até a conexão com o Firebase Spark.
+
 ## Início Rápido (em outro computador)
 Siga o guia completo em [`docs/SETUP.md`](docs/SETUP.md). Em resumo:
 1. Instale o **Node.js (LTS)**.

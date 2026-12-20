@@ -57,7 +57,18 @@ Faça isso apenas **uma vez** na sua conta do Google:
 
 ---
 
-## 4. Como colocar no ar na internet (Firebase Hosting — Grátis)
+## 4. Como publicar o site de teste no GitHub Pages
+
+O repositório já tem um fluxo que compila e publica o PWA quando há uma atualização na branch `main`.
+
+1. No GitHub, abra o repositório `souugui/birl` e entre em **Settings → Pages**.
+2. Em **Build and deployment → Source**, escolha **GitHub Actions**.
+3. Aguarde o fluxo **Publicar no GitHub Pages** terminar em **Actions**.
+4. Abra <https://souugui.github.io/birl/>.
+
+Esta versão serve para testar a tela. Os dados ficam salvos em cada navegador e ainda não são compartilhados entre o painel e os celulares; isso depende da conexão com o Firebase Spark.
+
+## 5. Como colocar no ar na internet (Firebase Hosting — Grátis)
 
 Quando quiser publicar (ou atualizar o site/app dos seus pais):
 
@@ -74,7 +85,7 @@ Quando quiser publicar (ou atualizar o site/app dos seus pais):
 
 ---
 
-## 5. Como instalar nos celulares Android dos seus pais (1 vez só!)
+## 6. Como instalar nos celulares Android dos seus pais (1 vez só!)
 
 ### No celular do seu Pai:
 1. Abra o **Google Chrome** e acesse `https://seu-projeto.web.app/pai`.
@@ -91,7 +102,7 @@ Quando quiser publicar (ou atualizar o site/app dos seus pais):
 
 ---
 
-## 6. Como adicionar mídias de exercícios (opcional, sem cartão)
+## 7. Como adicionar mídias de exercícios (opcional, sem cartão)
 
 Você pode adicionar GIFs, imagens e vídeos MP4/WebM:
 1. **Link direto:** Cole no painel `/admin` uma URL direta de GIF, imagem ou vídeo. O vídeo aparece como demonstração sem som e em repetição; ao ampliar, ficam disponíveis os controles do próprio vídeo.

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birl</title>
+    <script>
+      (() => {
+        const base = '/birl/';
+        const location = window.location;
+        if (!location.pathname.startsWith(base)) {
+          location.replace(base);
+          return;
+        }
+
+        const route = location.pathname.slice(base.length);
+        const requestedPath = `/${route}${location.search}${location.hash}`;
+        location.replace(`${base}?p=${encodeURIComponent(requestedPath)}`);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Abrindo o Birl…</p>
+  </body>
+</html>
