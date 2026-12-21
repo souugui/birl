@@ -4,7 +4,7 @@ O **Birl** combina duas referências:
 - **No App dos Pais (`/pai` e `/mae`)**: fluxo de treino guiado estilo **Ganbaru Method** + clareza na tabela de séries estilo **Strong / Hevy**, adaptado com **letras grandes, alto contraste e zero poluição visual**.
 - **No Painel Admin (`/admin`)**: velocidade e limpeza visual estilo **Hevy Coach** + organização por aluno estilo **TrueCoach**.
 
-**Ícones em toda a interface:** usar desenhos vetoriais simples, monocromáticos e com a mesma cor do texto ao redor. O logo nas telas usa o desenho de bengala enviado pelo dono do projeto. Não usar emojis como ícones.
+**Ícones em toda a interface:** usar desenhos vetoriais simples, monocromáticos e com a mesma cor do texto ao redor. O logo nas telas usa o desenho de bengala enviado pelo dono do projeto. Não usar emojis como ícones. Os links compartilháveis de Pai e Mãe usam metadados próprios e o PNG de bengala correspondente; o manifesto de cada PWA aponta para o mesmo ícone.
 
 ---
 

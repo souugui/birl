@@ -481,7 +481,7 @@ export function ActiveWorkoutPage({ athleteId }: ActiveWorkoutPageProps) {
               className="inline-flex h-14 w-14 items-center justify-center justify-self-end rounded-full focus-visible:outline-4 focus-visible:outline-offset-2"
             >
               <img
-                src="/images/help-son.jpg"
+                src={`${import.meta.env.BASE_URL}images/help-son.jpg`}
                 alt=""
                 className="h-14 w-14 rounded-full object-cover"
                 decoding="async"

@@ -1,6 +1,6 @@
 # STATUS.md — Estado Atual do Projeto Birl
 
-> **Última atualização:** 2026-12-19
+> **Última atualização:** 2026-12-20
 > **Etapa atual:** Fase 2 concluída ✅ (MVP local e ajustes visuais do painel prontos, validados com `typecheck` + `build` + PWA) — Pronto para testes locais antes da **Fase 3 (Firebase Spark + Produção)**
 
 ---
@@ -182,6 +182,11 @@
 - [x] A página em `souugui.github.io/birl/` ficava vazia porque o GitHub Pages servia o código-fonte, enquanto o app precisa dos arquivos compilados pelo Vite.
 - [x] O build agora usa `/birl/` no Pages, o React Router respeita esse caminho, os ícones e manifests usam endereços relativos e um fallback recupera rotas internas como Pai, Mãe e Admin.
 - [x] Adicionado fluxo do GitHub Actions para verificar TypeScript, gerar `dist` e publicar o PWA ao atualizar `main`. O site foi publicado e validado em `https://souugui.github.io/birl/`: HTML, JavaScript, CSS e os dois manifests PWA respondem corretamente. Os dados ainda ficam separados por navegador até a conexão com o Firebase Spark.
+
+### Ícones compartilhados e foto de Ajuda no GitHub Pages — 2026-12-20 ✅
+- [x] Os links `/pai` e `/mae` agora têm páginas estáticas com metadados de compartilhamento e o PNG da bengala correspondente; o app também seleciona o manifest correto ao trocar de perfil.
+- [x] A foto de Ajuda usa o caminho base do site, para continuar visível no endereço publicado em `/birl/`.
+- [x] `npm run typecheck` e `VITE_BASE_PATH=/birl/ npm run build` passaram; os arquivos de compartilhamento e a foto estão presentes no build.
 
 ---
 

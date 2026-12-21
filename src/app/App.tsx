@@ -23,7 +23,16 @@ function RouteTitleUpdater() {
     const touchIcon = document.querySelector<HTMLLinkElement>(
       'link[rel="apple-touch-icon"]',
     );
+    let manifestLink = document.querySelector<HTMLLinkElement>(
+      'link[rel="manifest"]',
+    );
     const assetBase = import.meta.env.BASE_URL;
+    if (!manifestLink) {
+      manifestLink = document.createElement('link');
+      manifestLink.rel = 'manifest';
+      document.head.appendChild(manifestLink);
+    }
+    manifestLink.href = `${assetBase}manifests/${isMotherApp ? 'mae' : 'pai'}.webmanifest`;
     if (favicon) {
       favicon.href = `${assetBase}icons/cane-${isMotherApp ? 'mae' : 'pai'}.svg`;
     }
